@@ -1,166 +1,69 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>S.mart | S Point Mart - Pokémon Card Store</title>
-
-    <meta name="description" content="Welcome to S.mart, a Pokémon card store for RCESC students. Explore cards and booster packs.">
-    <meta name="theme-color" content="#080b14">
-
-    <meta property="og:title" content="S.mart | S Point Mart">
-    <meta property="og:description" content="Discover Pokémon cards and booster packs at S.mart.">
-    <meta property="og:type" content="website">
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A student-focused Pokémon card and booster pack catalogue for RCESC.">
+<title>S.mart | S Point Mart - Pokémon Cards & Packs</title>
+<meta name="description" content="S.mart (S Point Mart) — Pokémon individual cards and booster packs for eligible RCESC students. Free shipping.">
+<meta name="keywords" content="S.mart, S Point Mart, Smart Mart, Pokémon cards, booster packs, RCESC">
+<meta property="og:title" content="S.mart | S Point Mart">
+<meta property="og:description" content="Pokémon cards and booster packs. Free shipping.">
+<meta property="og:image" content="assets/s-mart-logo.webp">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/webp" href="assets/s-mart-logo.webp">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-
-<header>
-    <a href="#home" class="logo">S<span>.mart</span></a>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#products">Products</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<header class="topbar">
+  <a class="brand" href="#"><img class="brand-logo" src="assets/s-mart-logo.webp" alt="S.mart — S Point Mart logo" onerror="this.style.display='none'"><span class="brand-name">S.mart<small>S POINT MART</small></span></a>
+  <nav><a href="#shop">Shop</a><a href="#honesty">Authenticity</a><a href="#info">Store Info</a></nav>
 </header>
-
 <main>
-
-<section class="hero" id="home">
-    <div class="hero-content">
-        <p class="eyebrow">WELCOME TO S POINT MART</p>
-
-        <h1>Your Pokémon<br>
-            <span>Collection Starts Here.</span>
-        </h1>
-
-        <p class="hero-description">
-            Discover Pokémon cards and booster packs
-            at S.mart.
-        </p>
-
-        <a href="#products" class="btn">Explore Collection →</a>
-    </div>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">COLLECT • TRADE • ENJOY</p>
+    <h1>Your next card<br><em>starts here.</em></h1>
+    <p class="hero-sub">Browse individual cards and booster packs in one simple catalogue. Fixed prices and free shipping.</p>
+    <a class="primary" href="https://wa.me/8801743786512?text=Hello%20S.mart%2C%20I%20would%20like%20to%20order%20from%20your%20catalogue." target="_blank" rel="noopener">Order Now <span>↗</span></a>
+  </div>
+  <div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-card"><span>★</span><b>POKÉMON</b><small>TRADING CARD COLLECTION</small><i>Gotta collect 'em!</i></div></div>
+</section>
+<section class="notice">
+  <div class="notice-icon">ⓘ</div>
+  <div><strong>Who this store is for</strong><p>Only for students under Class 8, and only within RCESC (Ramu Cantonment English School and College).</p></div>
+</section>
+<section class="shop-section" id="shop">
+  <div class="section-head"><div><p class="eyebrow">THE COLLECTION</p><h2>Shop products</h2></div><span class="count" id="count"></span></div>
+  <div class="toolbar"><input id="search" type="search" placeholder="Search cards and packs…" aria-label="Search products"><div class="filters" id="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Individual Cards">Individual Cards</button><button class="filter" data-filter="Booster Packs">Booster Packs</button><button class="filter" data-filter="Card Collection">Collections</button></div></div>
+  <div class="product-grid" id="products"></div>
+</section>
+<section class="honesty" id="honesty">
+  <div><p class="eyebrow">OUR PROMISE</p><h2>Honest labels.<br><em>No confusion.</em></h2></div>
+  <div class="honesty-copy"><p>We will clearly identify whether each item is genuine or an unofficial replica. Unofficial products will never be presented as official Pokémon products.</p><p class="status-note">Authenticity information for the currently listed items has not yet been supplied. Please check the label with the seller before making a decision.</p></div>
+</section>
+<section class="store-info" id="info">
+  <div><p class="eyebrow">GOOD TO KNOW</p><h2>Simple, clear pricing.</h2></div>
+  <div class="info-grid"><article><span>৳</span><h3>Fixed prices</h3><p>The prices shown are the selling prices.</p></article><article><span>↗</span><h3>Free shipping</h3><p>Shipping cost is free.</p></article><article><span>▣</span><h3>Booster packs</h3><p>Booster packs are ৳40 per pack — not for the whole display.</p></article></div>
 </section>
 
-<section class="section" id="products">
-
-    <div class="section-heading">
-        <p class="eyebrow">OUR COLLECTION</p>
-        <h2>Featured Products</h2>
-        <p>Explore our Pokémon card collection.</p>
-    </div>
-
-    <div class="products">
-
-        <article class="product" data-name="Black"
-            data-price="৳370"
-            data-description="Pokémon card collection. Contact us for product details.">
-            <div class="product-image">🃏</div>
-            <h3>Black</h3>
-            <p>Pokémon Card Collection</p>
-            <div class="price">৳370</div>
-            <button class="btn details-btn">View Details</button>
-        </article>
-
-        <article class="product" data-name="Booster Packs"
-            data-price="৳40 / pack"
-            data-description="Pokémon Booster Packs. Price is ৳40 per individual pack.">
-            <div class="product-image">🎴</div>
-            <h3>Booster Packs</h3>
-            <p>Pokémon Booster Packs</p>
-            <div class="price">৳40 / pack</div>
-            <button class="btn details-btn">View Details</button>
-        </article>
-
-        <article class="product" data-name="Golden"
-            data-price="৳360"
-            data-description="Pokémon card collection. Contact us for product details.">
-            <div class="product-image">✨</div>
-            <h3>Golden</h3>
-            <p>Pokémon Card Collection</p>
-            <div class="price">৳360</div>
-            <button class="btn details-btn">View Details</button>
-        </article>
-
-        <article class="product" data-name="Silver"
-            data-price="৳350"
-            data-description="Pokémon card collection. Contact us for product details.">
-            <div class="product-image">🌟</div>
-            <h3>Silver</h3>
-            <p>Pokémon Card Collection</p>
-            <div class="price">৳350</div>
-            <button class="btn details-btn">View Details</button>
-        </article>
-
-        <article class="product" data-name="Venusaur Holo"
-            data-price="৳17,500"
-            data-description="Special Venusaur Holo Pokémon card.">
-            <div class="product-image">🌿</div>
-            <h3>Venusaur Holo</h3>
-            <p>Special Pokémon Card</p>
-            <div class="price">৳17,500</div>
-            <button class="btn details-btn">View Details</button>
-        </article>
-
-    </div>
-
-    <p class="notice">
-        Product images and final product details will be added.
-    </p>
+<section class="founder">
+  <p class="eyebrow">ABOUT THE STORE</p>
+  <h2>Founded by <em>Shuvro M Roy</em></h2>
+  <p>S.mart (S Point Mart) is a student-focused card store for the RCESC community.</p>
+  <div class="contact-card">
+    <div><strong>WhatsApp Contact</strong><span>01743-786512</span></div>
+    <a href="https://wa.me/8801743786512?text=Hello%20S.mart%2C%20I%20would%20like%20to%20order%20from%20S.mart." target="_blank" rel="noopener">Order Now ↗</a>
+  </div>
 </section>
-
-<section class="section about" id="about">
-    <p class="eyebrow">ABOUT US</p>
-    <h2>Welcome to S.mart</h2>
-    <p>
-        S.mart is a student-focused Pokémon card store
-        created for the RCESC community.
-    </p>
-    <p>Free shipping on orders.</p>
+<section class="schedule">
+  <div><p class="eyebrow">STORE SCHEDULE</p><h2>When we're available</h2></div>
+  <p><strong>Friday & Saturday: CLOSED</strong><br>Product handover and order activity are paused on Fridays and Saturdays. Please contact us on WhatsApp on other days.</p>
 </section>
-
-<section class="section contact" id="contact">
-    <h2>Ready to Order?</h2>
-    <p>Contact S.mart through WhatsApp.</p>
-    <a class="btn"
-       href="https://wa.me/8801743786512"
-       target="_blank" rel="noopener">
-       Contact Us
-    </a>
+<section class="order-note">
+  <h2>Interested in an item?</h2>
+  <p>This is a public product catalogue, not a checkout or payment page. Please involve a parent/guardian and follow school rules before arranging any purchase. No student contact or payment details are collected here.</p>
 </section>
-
 </main>
-
-<footer>
-    <div class="logo">S<span>.mart</span></div>
-    <p>© 2026 S.mart | S Point Mart</p>
-    <p>Open Sunday to Thursday | Closed Friday & Saturday</p>
-    <p>For RCESC students under Class 8 only.</p>
-</footer>
-
-<div class="modal" id="productModal" hidden>
-    <div class="modal-content">
-        <button class="close-modal" aria-label="Close">×</button>
-        <p class="eyebrow">PRODUCT DETAILS</p>
-        <h2 id="modalName"></h2>
-        <p id="modalDescription"></p>
-        <div class="price" id="modalPrice"></div>
-        <a id="orderLink" class="btn"
-           href="#" target="_blank" rel="noopener">
-           Order Now
-        </a>
-    </div>
-</div>
-
-<script src="script.js"></script>
-
-</body>
-</html>
-
+<footer><div class="brand footer-brand"><img class="brand-logo" src="assets/s-mart-logo.webp" alt="S.mart logo" onerror="this.style.display='none'"><span class="brand-name">S.mart<small>S POINT MART</small></span></div><p>Founder: Shuvro M Roy · For eligible RCESC students under Class 8 only.</p><small>Pokémon is a trademark of its respective owner. This independent catalogue is not affiliated with or endorsed by The Pokémon Company.</small></footer>
+<script>window.PRODUCTS = [{"id": "black", "name": "Black", "price": 370, "unit": "Fixed Price", "category": "Card Collection", "image": "black.jpg", "description": "Black Pokémon card collection box with fixed price (370 BDT) and free shipping for eligible RCESC students.", "auth": "Authenticity details to be confirmed."}, {"id": "booster", "name": "Booster Packs", "price": 40, "unit": "Fixed Price · 1 pack", "category": "Booster Packs", "image": "booster-packs.jpg", "description": "Choose individual booster packs. Fixed price is ৳40 (40 BDT) per 1 pack — not for the whole display.", "auth": "Authenticity details to be confirmed."}, {"id": "golden", "name": "Golden", "price": 360, "unit": "Fixed Price", "category": "Card Collection", "image": "golden.jpg", "description": "Golden Pokémon card collection box with fixed price (360 BDT) and free shipping for eligible RCESC students.", "auth": "Authenticity details to be confirmed."}, {"id": "silver", "name": "Silver", "price": 350, "unit": "Fixed Price", "category": "Card Collection", "image": "silver.jpg", "description": "Silver Pokémon card collection box with fixed price (350 BDT) and free shipping for eligible RCESC students.", "auth": "Authenticity details to be confirmed."}, {"id": "venusaur", "name": "Venusaur Holo", "price": 17500, "unit": "Fixed Price", "category": "Individual Cards", "image": "venusaur-holo.jpg", "description": "Venusaur holographic individual card (100 HP, Stage 2) in a protective case. Fixed selling price: ৳17,500 (17500 BDT) with free shipping.", "auth": "Authenticity details to be confirmed."}];</script><script src="script.js"></script>
+</body></html>
